@@ -4,7 +4,7 @@
 
 *Building a solid foundation in multi-cloud data infrastructure and scalable data pipelines.*
 
-[LinkedIn](www.linkedin.com/in/ali-zafar-sec1) | [GitHub](https://github.com/alizafarsec1)
+[LinkedIn](https://www.linkedin.com/in/ali-zafar-sec1) | [GitHub](https://github.com/alizafarsec1)
 
 ## 🚀 About Me
 
