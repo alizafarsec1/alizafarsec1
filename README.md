@@ -1,94 +1,143 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,45:123B36,100:00C896&height=220&section=header&text=ALI%20ZAFAR&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Aspiring%20Cloud%20Data%20Engineer&descAlignY=59&descSize=19" width="100%" alt="Ali Zafar profile banner" /><a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00C896&center=true&vCenter=true&width=700&lines=Python+%7C+SQL+%7C+Data+Engineering;Building+ETL+Pipelines+and+Data+Warehouses;Learning+Big+Data+and+Cloud+Platforms" alt="Animated profile tagline" />
-</a><p>
-  <a href="https://ali-dataengineer.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C896?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio" /></a>
-  <a href="https://github.com/alizafarsec1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-</p><img src="https://komarev.com/ghpvc/?username=alizafarsec1&style=flat-square&color=00C896&label=PROFILE+VIEWS" alt="Profile views" /></div>👋 About Me
-I'm Ali Zafar, a Cloud Data Engineering student at Saylani Mass IT Training (SMIT), Karachi, Pakistan.
 
-I am focused on learning how to collect, clean, transform, store, and manage data. I enjoy building practical projects that turn raw datasets into structured information for analytics and decision-making.
-- 🐍 Working with Python, Pandas, and NumPy
-- 🗄️ Learning SQL, relational databases, and database administration
-- 🔄 Practising ETL workflows and data pipeline development
-- 🏛️ Exploring data warehousing and dimensional data modelling
-- ⚡ Learning distributed data processing and big data technologies
-- ☁️ Growing my knowledge of cloud data engineering
-My goal: Become a professional Data Engineer by developing strong fundamentals and building real-world projects.
-🧰 Skills & Technologies
-Select a technology icon or badge to open its official website or documentation.
-Programming & Data Processing
-<p>
-  <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" alt="Python" /></a>
-  <a href="https://pandas.pydata.org/docs/" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas documentation" /></a>
-  <a href="https://numpy.org/doc/" target="_blank"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy documentation" /></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" /></a>
-</p>SQL & Databases
-<p>
-  <a href="https://www.w3schools.com/sql/" target="_blank"><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL learning reference" /></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /></a>
-  <a href="https://www.postgresql.org/docs/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL documentation" /></a>
-  <a href="https://www.ibm.com/products/db2" target="_blank"><img src="https://img.shields.io/badge/Db2-1F70C1?style=for-the-badge&logo=databricks&logoColor=white" alt="Db2 database" /></a>
-  <a href="https://www.mongodb.com/docs/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" alt="MongoDB documentation" /></a>
-  <a href="https://cassandra.apache.org/_/index.html" target="_blank"><img src="https://img.shields.io/badge/Apache%20Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white" alt="Apache Cassandra" /></a>
-</p>Data Engineering & Big Data
-<p>
-  <a href="https://airflow.apache.org/docs/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" /></a>
-  <a href="https://kafka.apache.org/documentation/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" /></a>
-  <a href="https://spark.apache.org/docs/latest/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" /></a>
-  <a href="https://hadoop.apache.org/docs/" target="_blank"><img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Apache Hadoop" /></a>
-  <a href="https://spark.apache.org/docs/latest/sql-programming-guide.html" target="_blank"><img src="https://img.shields.io/badge/Spark%20SQL-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark SQL" /></a>
-</p>Data Warehousing, BI & Analytics
-<p>
-  <a href="https://www.snowflake.com/" target="_blank"><img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" /></a>
-  <a href="https://cloud.google.com/looker/docs" target="_blank"><img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker documentation" /></a>
-  <a href="https://www.ibm.com/products/cognos-analytics" target="_blank"><img src="https://img.shields.io/badge/BI%20Dashboards-4B5563?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Business intelligence dashboards" /></a>
-</p>Development Tools
-<p>
-  <a href="https://git-scm.com/doc" target="_blank"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" alt="Git documentation" /></a>
-  <a href="https://docs.github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub documentation" /></a>
-  <a href="https://code.visualstudio.com/docs" target="_blank"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" alt="Visual Studio Code documentation" /></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://skillicons.dev/icons?i=linux&theme=dark" height="48" alt="Linux" /></a>
-</p>Core Data Engineering Concepts
-<p>
-  <img src="https://img.shields.io/badge/ETL%20%26%20ELT-Data%20Pipelines-00A884?style=flat-square" alt="ETL and ELT" />
-  <img src="https://img.shields.io/badge/Data%20Warehousing-Star%20Schema-2563EB?style=flat-square" alt="Data warehousing and Star Schema" />
-  <img src="https://img.shields.io/badge/Database%20Design-RDBMS-4479A1?style=flat-square" alt="Database design" />
-  <img src="https://img.shields.io/badge/NoSQL-Data%20Stores-13AA52?style=flat-square" alt="NoSQL" />
-  <img src="https://img.shields.io/badge/Data%20Quality-Validation-0D9488?style=flat-square" alt="Data quality" />
-  <img src="https://img.shields.io/badge/Generative%20AI-Foundations-8B5CF6?style=flat-square" alt="Generative AI foundations" />
-  <img src="https://img.shields.io/badge/Database%20Administration-DBA-64748B?style=flat-square" alt="Database administration" />
-</p>🚀 Featured Projects
-PeopleOps Data Engineering Pipeline & Analytics Warehouse
-An end-to-end HR and attendance data engineering project that transforms raw organizational data into structured warehouse tables for reporting and analysis.
-- Python-based data extraction, cleaning, and transformation.
-- SQL Server and T-SQL for warehouse loading and querying.
+# 👋 Hi, I'm Ali Zafar
+
+<div align="center">
+
+### Aspiring Data Engineer &nbsp;|&nbsp; Cloud Data Engineering Student
+
+*Building practical data solutions with Python, SQL, and modern data engineering technologies.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00A884?style=flat&logo=vercel&logoColor=white)](https://ali-dataengineer.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-alizafarsec1-181717?style=flat&logo=github&logoColor=white)](https://github.com/alizafarsec1)
+
+![Focus](https://img.shields.io/badge/Focus-Data%20Engineering-2563EB?style=flat)
+![Learning](https://img.shields.io/badge/Learning-Cloud%20Data%20Engineering-00A884?style=flat)
+
+</div>
+
+---
+
+## 🚀 About Me
+
+I'm **Ali Zafar**, a Cloud Data Engineering student at **Saylani Mass IT Training (SMIT), Karachi, Pakistan**.
+
+I'm passionate about transforming raw data into meaningful information through data processing, database management, and ETL pipeline development.
+
+My focus is on developing practical engineering skills and building real-world projects using Python, SQL, and modern data platforms.
+
+| Highlight | Details |
+|---|---|
+| 🎓 Education | Cloud Data Engineering — Saylani Mass IT Training |
+| 🐍 Programming | Python, Pandas, NumPy |
+| 🗄️ Databases | SQL, Microsoft SQL Server, MySQL, PostgreSQL |
+| 🔄 Data Engineering | ETL, Data Pipelines, Data Quality |
+| 🏗️ Architecture | Star Schema, Data Warehousing, SCD Type 2 |
+| ☁️ Cloud | Snowflake, Cloud Data Engineering Fundamentals |
+| 🎯 Career Goal | Professional Data Engineer |
+
+---
+
+## 🛠️ Technical Expertise
+
+| Category | Technologies |
+|---|---|
+| **🐍 Programming Languages** | [Python](https://www.python.org/) · [Bash](https://www.gnu.org/software/bash/) |
+| **📊 Data Processing** | [Pandas](https://pandas.pydata.org/docs/) · [NumPy](https://numpy.org/doc/) |
+| **🗄️ Relational Databases** | [SQL](https://www.w3schools.com/sql/) · [MySQL](https://dev.mysql.com/doc/) · [PostgreSQL](https://www.postgresql.org/docs/) · [IBM Db2](https://www.ibm.com/products/db2) |
+| **🌐 NoSQL Databases** | [MongoDB](https://www.mongodb.com/docs/) · [Apache Cassandra](https://cassandra.apache.org/_/index.html) · [Apache CouchDB](https://couchdb.apache.org/) |
+| **⚙️ Data Pipelines** | [Apache Airflow](https://airflow.apache.org/docs/) · [Apache Kafka](https://kafka.apache.org/documentation/) · ETL |
+| **⚡ Big Data** | [Apache Spark](https://spark.apache.org/docs/latest/) · [PySpark](https://spark.apache.org/docs/latest/api/python/) · [Hadoop](https://hadoop.apache.org/docs/) · [Spark SQL](https://spark.apache.org/docs/latest/sql-programming-guide.html) |
+| **🏛️ Data Architecture** | Data Warehousing · Star Schema · Dimensional Modelling · Data Quality |
+| **📈 BI & Analytics** | [Looker](https://cloud.google.com/looker/docs) · [IBM Cognos Analytics](https://www.ibm.com/products/cognos-analytics) · Dashboards |
+| **☁️ Cloud Platforms** | [Snowflake](https://docs.snowflake.com/) · Cloud Data Engineering |
+| **🧰 Development Tools** | [Git](https://git-scm.com/doc) · [GitHub](https://docs.github.com/) · [VS Code](https://code.visualstudio.com/docs) · [Linux](https://www.linux.org/) |
+
+---
+
+## 💼 Featured Projects
+
+### 🏢 PeopleOps Data Engineering Pipeline & Analytics Warehouse
+
+An end-to-end HR and Attendance Data Engineering Pipeline designed to transform raw organizational data into analytics-ready warehouse tables.
+
+**Key Features:**
+- Python-based data extraction and transformation.
+- Pandas and NumPy for data processing.
+- Microsoft SQL Server and T-SQL.
+- Multi-stage ETL architecture.
 - Star Schema dimensional modelling.
-- Slowly Changing Dimension (SCD) Type 2 implementation.
-- Data quality checks and validation workflows.
-🔗 Explore my portfolio
-📚 Learning Journey
-I am continuously developing my skills across these areas:
-Area	Topics
-Programming	Python, Pandas, NumPy, Bash
-Databases	SQL, RDBMS, MySQL, PostgreSQL, database administration
-NoSQL	MongoDB, Cassandra, document and distributed databases
-Pipelines	ETL, workflow orchestration, Airflow, Kafka
-Warehousing	Data warehouse design, Star Schema, dimensional modelling
-Big Data	Hadoop, Spark, Spark SQL, distributed processing
-Analytics	BI dashboards, data analysis, reporting
-Emerging Skills	Generative AI applications in data engineering
-📈 GitHub Analytics
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=alizafarsec1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarsec1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" /><img src="https://streak-stats.demolab.com?user=alizafarsec1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" /><img src="https://github-readme-activity-graph.vercel.app/graph?username=alizafarsec1&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" /></div>🎯 Current Focus
-- Strengthening Python and SQL through practical exercises.
-- Building reliable ETL pipelines.
-- Practising relational and NoSQL database concepts.
-- Learning data warehouse architecture and dimensional modelling.
-- Exploring Apache Airflow, Kafka, Spark, and cloud data platforms.
-- Improving problem-solving and technical communication.
-🤝 Connect With Me
-<p>
-  <a href="https://ali-dataengineer.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00C896?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/alizafarsec1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p><div align="center">“Turning raw data into meaningful insights — one pipeline at a time.”
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C896,55:123B36,100:080D18&height=110&section=footer" width="100%" alt="Profile footer" /></div>
+- Slowly Changing Dimension (SCD Type 2).
+- Automated Data Quality validation.
+- Rejection handling and audit tracking.
+
+**Technologies:** `Python` `Pandas` `NumPy` `SQL Server` `T-SQL` `ETL`
+
+🔗 **[Explore My Portfolio](https://ali-dataengineer.vercel.app/)**
+
+---
+
+## 📚 Learning Journey
+
+| Area | Topics |
+|---|---|
+| **Python Development** | Python, Functions, Data Structures, Pandas, NumPy |
+| **Database Engineering** | SQL, RDBMS, Database Design, Database Administration |
+| **ETL Engineering** | Extraction, Transformation, Loading, Data Pipelines |
+| **Workflow Automation** | Bash, Apache Airflow, Apache Kafka |
+| **Data Warehousing** | Star Schema, Dimensional Modelling, Warehouse Architecture |
+| **NoSQL & Big Data** | MongoDB, Cassandra, Hadoop, Apache Spark |
+| **Analytics** | Data Analysis, BI Dashboards, Looker |
+| **Cloud & AI** | Snowflake, Cloud Data Concepts, Generative AI |
+
+---
+
+## 🏅 Certifications & Learning
+
+- **Snowflake Hands-On Essentials: Data Warehousing**
+- **Snowflake Hands-On Essentials: Collaboration & Marketplace**
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alizafarsec1&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/alizafarsec1)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarsec1&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/alizafarsec1)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=alizafarsec1&theme=tokyonight&hide_border=true)](https://github.com/alizafarsec1)
+
+![Profile Views](https://komarev.com/ghpvc/?username=alizafarsec1&style=flat&color=00A884&label=Profile+Views)
+
+</div>
+
+---
+
+## 🎯 Current Goals
+
+- Strengthen Python and SQL skills.
+- Build production-style ETL pipelines.
+- Improve database design and optimization.
+- Learn Apache Airflow, Kafka, and Spark.
+- Explore Snowflake and cloud data platforms.
+- Develop end-to-end data engineering projects.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in data engineering, cloud technologies, practical projects, and learning opportunities.
+
+| Channel | Link |
+|---|---|
+| 🌐 Portfolio | [ali-dataengineer.vercel.app](https://ali-dataengineer.vercel.app/) |
+| 💻 GitHub | [github.com/alizafarsec1](https://github.com/alizafarsec1) |
+
+<div align="center">
+
+⭐ **Thanks for visiting my GitHub profile!** ⭐
+
+*Learning, building, and growing — one data pipeline at a time.*
+
+</div>
