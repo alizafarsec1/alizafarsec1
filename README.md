@@ -6,7 +6,7 @@
   <a href="https://ali-dataengineer.vercel.app/" target="_blank">
     <img src="https://shields.io" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/ali-zafar-sec1" target="_blank">
+  <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
   </a>
   <a href="mailto:alizafar.sec1@gmail.com">
@@ -38,11 +38,11 @@ I am **Ali Zafar**, a Cloud Data Engineering Trainee at **Saylani Mass IT Traini
 <br/>
 
 <div align="center">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Snowflake" />
+  <img src="https://shields.io" alt="T-SQL" />
+  <img src="https://shields.io" alt="Pandas" />
+  <img src="https://shields.io" alt="NumPy" />
+  <img src="https://shields.io" alt="ETL" />
 </div>
 
 ---
