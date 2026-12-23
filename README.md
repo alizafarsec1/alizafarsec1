@@ -1,43 +1,76 @@
-# 👋 Hi, I'm Ali Zafar
+<div align="center">
 
-### Cloud Data Engineering Trainee | Python & SQL Enthusiast
+<img src="https://demolab.com" alt="Typing SVG" />
 
-*Building a solid foundation in multi-cloud data infrastructure and scalable data pipelines.*
+<p>
+  <a href="https://ali-dataengineer.vercel.app/" target="_blank">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ali-zafar-sec1" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+  <a href="mailto:alizafar.sec1@gmail.com">
+    <img src="https://shields.io" alt="Email" />
+  </a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/ali-zafar-sec1) | [GitHub](https://github.com/alizafarsec1)
-
-## 🚀 About Me
-
-I am an aspiring **Data Engineer** currently undergoing intensive, production-grade training in the **9-Month Multi-Cloud Data Engineering Program** at **Saylani Mass IT Training (SMIT)** in Karachi, Pakistan. 
-
-I focus on transforming raw datasets into clean, structured data pipelines, and I have maintained a **100% attendance track record** in my coursework, demonstrating strong discipline and dedication.
-
-- 🛠️ **Current Focus:** Master level execution of Python scripting and SQL database management.
-- 🎯 **Aspiration:** Designing Medallion Lakehouse architectures across AWS and Azure cloud platforms.
-- 🗺️ **Location:** Karachi, Pakistan
-
-## 🛠️ Technical Journey & Tools
-
-| Category | Technologies / Tools |
-| :--- | :--- |
-| **🐍 Programming** | Python (Core, Data Structures, Automation scripts) |
-| **📊 Databases** | SQL (Query Optimization, Relational Database Management) |
-| **⚙️ Core Skills** | Linux Command Line, Git & GitHub Version Control |
-| **☁️ Cloud (Learning)** | Cloud Data Pipelines, Data Warehousing, API Architecture |
-
-## 💼 Academic & Training Milestones
-
-**🌟 Cloud Data Engineering Trainee** — Saylani Mass IT Training (SMIT) 
-*Aug 2026 – Present*
-* Maintained **100% Attendance Overview** (6/6 classes completed flawlessly).
-* Studying data infrastructure design under senior industry mentors.
-
-  ## 🤝 Let's Connect
-
-I am highly motivated to connect with fellow data enthusiasts, cloud engineers, and mentors to accelerate my learning path!
-
-- 🔗 **LinkedIn:** www.linkedin.com/in/ali-zafar-sec1
-- 💻 **GitHub:**   https://github.com/alizafarsec1
+</div>
 
 ---
-*Built with commitment to data engineering excellence.*
+
+### 👨‍💻 About Me
+
+I am **Ali Zafar**, a Cloud Data Engineering Trainee at **Saylani Mass IT Training (SMIT)** in Karachi, Pakistan. I turn raw, messy datasets into reliable, audit-ready pipelines and dimensional data warehouses.
+
+- ❄️ **Cloud Warehousing:** Practicing Snowflake stages, `COPY INTO`, `VARIANT` JSON parsing, and data sharing.
+- 🏗️ **Data Modeling:** Designing Medallion architectures (Bronze → Silver → Gold), Star Schemas, and SCD Type 2 history.
+- 🛡️ **Data Quality:** Enforcing row-hash idempotency, automated assertions, and explicit rejection logs.
+- 🌐 **Live Portfolio:** Explore full architecture diagrams and case studies at **[ali-dataengineer.vercel.app](https://ali-dataengineer.vercel.app/)**.
+
+---
+
+### 🛠️ Tech Stack & Icons
+
+<div align="center">
+  <img src="https://skillicons.dev" alt="Tech Icons" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</div>
+
+---
+
+### 🏅 Verified Badges
+
+- **Snowflake Hands-On Essentials: Data Warehousing** — *Snowflake University (Dec 2026)*
+- **Snowflake Hands-On Essentials: Collaboration & Marketplace** — *Snowflake University (Dec 2026)*
+
+---
+
+### 🚀 Featured Case Studies
+
+- **[PeopleOps Pipeline & Analytics Warehouse](https://ali-dataengineer.vercel.app/):** Automated 6-stage HR and attendance pipeline processing 182k+ records with SCD Type 2 tracking, `_row_hash` checks, and rejection audit logs.
+- **[Modern SQL Data Warehouse](https://github.com):** Three-layer warehouse consolidating CRM and ERP files into a clean star schema using T-SQL.
+- **[Global Banks ETL Pipeline](https://ali-dataengineer.vercel.app/):** Python and Pandas workflow extracting bank valuations, converting currencies, and loading dual CSV and SQLite targets with timestamped logs.
+
+---
+
+### 📈 GitHub Activity
+
+<div align="center">
+  <img height="165em" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165em" src="https://vercel.app" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://komarev.com" alt="Profile Views" />
+</div>
