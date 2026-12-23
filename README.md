@@ -11,11 +11,14 @@
 
 ### About Me
 
-- 🎓 Cloud Data Engineering student at Saylani Mass IT Training (SMIT), Karachi.
-- 🐍 Learning Python, SQL, and Data Engineering concepts.
-- 🔄 Interested in ETL pipelines, data warehousing, and data processing.
-- ☁️ Exploring Cloud Data Engineering with AWS and Azure.
-- 🚀 Building practical projects to improve my technical skills.
+I'm a Cloud Data Engineering student at Saylani Mass IT Training (SMIT), Karachi, passionate about working with data, building data pipelines, and learning modern data technologies.
+
+- 🎓 Studying Cloud Data Engineering at SMIT.
+- 🐍 Developing my Python programming skills.
+- 🗄️ Learning SQL and database management.
+- 🔄 Interested in ETL pipelines and data warehousing.
+- ☁️ Exploring AWS and Azure cloud technologies.
+- 🚀 Building practical projects to improve my knowledge.
 
 ### Technical Skills
 
@@ -35,23 +38,62 @@
   <a href="https://github.com/alizafarsec1"><img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white" /></a>
 </p>
 
+### Learning Focus
+
+- Python for Data Engineering
+- SQL and Relational Databases
+- Data Cleaning and Transformation
+- ETL and Data Pipeline Development
+- Data Warehousing and Star Schema
+- Big Data Technologies
+- Cloud Data Engineering
+
 ### Featured Project
 
 **PeopleOps Data Engineering Pipeline & Analytics Warehouse**
 
-- Built an HR and attendance data pipeline using Python and SQL Server.
-- Worked on data extraction, cleaning, transformation, and loading.
-- Designed a Star Schema data warehouse.
-- Explored Slowly Changing Dimensions (SCD Type 2) and data quality checks.
+An end-to-end HR and Attendance Data Engineering project built using Python and Microsoft SQL Server.
 
-### Portfolio
+- Extracted and processed raw organizational data.
+- Cleaned and transformed datasets using Python.
+- Loaded transformed data into SQL Server.
+- Designed a Star Schema Data Warehouse.
+- Explored SCD Type 2 implementation.
+- Worked on automated Data Quality checks.
 
-🌐 [Visit My Portfolio](https://ali-dataengineer.vercel.app/)
+### Connect With Me
+
+<p align="left">
+  <a href="https://ali-dataengineer.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/alizafarsec1" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+### GitHub Statistics
+
+<p align="center">
+  <a href="https://github.com/alizafarsec1">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=alizafarsec1&show_icons=true&hide_border=true&theme=default" />
+  </a>
+  <a href="https://github.com/alizafarsec1">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarsec1&layout=compact&hide_border=true&theme=default" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/alizafarsec1">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=alizafarsec1&hide_border=true" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  <a href="https://github.com/alizafarsec1">
-    <img src="https://github-readme-stats.vercel.app/api?username=alizafarsec1&show_icons=true&hide_border=true" alt="GitHub Stats" />
-  </a>
+  <i>Learning every day. Building step by step. Growing as a Data Engineer.</i>
 </p>
