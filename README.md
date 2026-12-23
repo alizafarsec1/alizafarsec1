@@ -4,7 +4,19 @@
 <h3 align="center">Aspiring Cloud Data Engineer | Python | SQL | Data Engineering</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alizafarsec1&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=alizafarsec1&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+<p align="center">
+  <a href="https://ali-dataengineer.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/alizafarsec1">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -52,28 +64,14 @@ I'm a Cloud Data Engineering student at Saylani Mass IT Training (SMIT), Karachi
 
 **PeopleOps Data Engineering Pipeline & Analytics Warehouse**
 
-An end-to-end HR and Attendance Data Engineering project built using Python and Microsoft SQL Server.
+An HR and Attendance Data Engineering project built using Python and Microsoft SQL Server.
 
 - Extracted and processed raw organizational data.
 - Cleaned and transformed datasets using Python.
 - Loaded transformed data into SQL Server.
 - Designed a Star Schema Data Warehouse.
 - Explored SCD Type 2 implementation.
-- Worked on automated Data Quality checks.
-
-### Connect With Me
-
-<p align="left">
-  <a href="https://ali-dataengineer.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/alizafarsec1" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+- Worked on Data Quality checks.
 
 ### GitHub Statistics
 
@@ -83,12 +81,6 @@ An end-to-end HR and Attendance Data Engineering project built using Python and 
   </a>
   <a href="https://github.com/alizafarsec1">
     <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarsec1&layout=compact&hide_border=true&theme=default" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/alizafarsec1">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=alizafarsec1&hide_border=true" />
   </a>
 </p>
 
