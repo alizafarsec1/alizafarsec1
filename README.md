@@ -1,143 +1,95 @@
-
 # 👋 Hi, I'm Ali Zafar
 
 <div align="center">
 
-### Aspiring Data Engineer &nbsp;|&nbsp; Cloud Data Engineering Student
+### 🚀 Aspiring Cloud Data Engineer
 
-*Building practical data solutions with Python, SQL, and modern data engineering technologies.*
+*Learning • Building • Exploring Cloud Data Engineering*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00A884?style=flat&logo=vercel&logoColor=white)](https://ali-dataengineer.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-alizafarsec1-181717?style=flat&logo=github&logoColor=white)](https://github.com/alizafarsec1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C896?style=for-the-badge&logo=vercel&logoColor=white)](https://ali-dataengineer.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alizafarsec1)
 
-![Focus](https://img.shields.io/badge/Focus-Data%20Engineering-2563EB?style=flat)
-![Learning](https://img.shields.io/badge/Learning-Cloud%20Data%20Engineering-00A884?style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=alizafarsec1&style=flat-square&color=00C896&label=PROFILE+VIEWS)
 
 </div>
 
----
-
-## 🚀 About Me
-
-I'm **Ali Zafar**, a Cloud Data Engineering student at **Saylani Mass IT Training (SMIT), Karachi, Pakistan**.
-
-I'm passionate about transforming raw data into meaningful information through data processing, database management, and ETL pipeline development.
-
-My focus is on developing practical engineering skills and building real-world projects using Python, SQL, and modern data platforms.
-
-| Highlight | Details |
-|---|---|
-| 🎓 Education | Cloud Data Engineering — Saylani Mass IT Training |
-| 🐍 Programming | Python, Pandas, NumPy |
-| 🗄️ Databases | SQL, Microsoft SQL Server, MySQL, PostgreSQL |
-| 🔄 Data Engineering | ETL, Data Pipelines, Data Quality |
-| 🏗️ Architecture | Star Schema, Data Warehousing, SCD Type 2 |
-| ☁️ Cloud | Snowflake, Cloud Data Engineering Fundamentals |
-| 🎯 Career Goal | Professional Data Engineer |
-
----
 
 ## 🛠️ Technical Expertise
 
-| Category | Technologies |
-|---|---|
-| **🐍 Programming Languages** | [Python](https://www.python.org/) · [Bash](https://www.gnu.org/software/bash/) |
-| **📊 Data Processing** | [Pandas](https://pandas.pydata.org/docs/) · [NumPy](https://numpy.org/doc/) |
-| **🗄️ Relational Databases** | [SQL](https://www.w3schools.com/sql/) · [MySQL](https://dev.mysql.com/doc/) · [PostgreSQL](https://www.postgresql.org/docs/) · [IBM Db2](https://www.ibm.com/products/db2) |
-| **🌐 NoSQL Databases** | [MongoDB](https://www.mongodb.com/docs/) · [Apache Cassandra](https://cassandra.apache.org/_/index.html) · [Apache CouchDB](https://couchdb.apache.org/) |
-| **⚙️ Data Pipelines** | [Apache Airflow](https://airflow.apache.org/docs/) · [Apache Kafka](https://kafka.apache.org/documentation/) · ETL |
-| **⚡ Big Data** | [Apache Spark](https://spark.apache.org/docs/latest/) · [PySpark](https://spark.apache.org/docs/latest/api/python/) · [Hadoop](https://hadoop.apache.org/docs/) · [Spark SQL](https://spark.apache.org/docs/latest/sql-programming-guide.html) |
-| **🏛️ Data Architecture** | Data Warehousing · Star Schema · Dimensional Modelling · Data Quality |
-| **📈 BI & Analytics** | [Looker](https://cloud.google.com/looker/docs) · [IBM Cognos Analytics](https://www.ibm.com/products/cognos-analytics) · Dashboards |
-| **☁️ Cloud Platforms** | [Snowflake](https://docs.snowflake.com/) · Cloud Data Engineering |
-| **🧰 Development Tools** | [Git](https://git-scm.com/doc) · [GitHub](https://docs.github.com/) · [VS Code](https://code.visualstudio.com/docs) · [Linux](https://www.linux.org/) |
+### 🐍 Programming Languages
 
----
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"/></a>
+</p>
 
-## 💼 Featured Projects
+### 📊 Data Processing
 
-### 🏢 PeopleOps Data Engineering Pipeline & Analytics Warehouse
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy"/></a>
+</p>
 
-An end-to-end HR and Attendance Data Engineering Pipeline designed to transform raw organizational data into analytics-ready warehouse tables.
+### 🗄️ Relational Databases
 
-**Key Features:**
-- Python-based data extraction and transformation.
-- Pandas and NumPy for data processing.
-- Microsoft SQL Server and T-SQL.
-- Multi-stage ETL architecture.
-- Star Schema dimensional modelling.
-- Slowly Changing Dimension (SCD Type 2).
-- Automated Data Quality validation.
-- Rejection handling and audit tracking.
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="SQL Server"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/ibm/1261FE" height="48" alt="IBM Db2"/></a>
+</p>
 
-**Technologies:** `Python` `Pandas` `NumPy` `SQL Server` `T-SQL` `ETL`
+### 🌐 NoSQL Databases
 
-🔗 **[Explore My Portfolio](https://ali-dataengineer.vercel.app/)**
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apachecassandra/1287B1" height="48" alt="Cassandra"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apachecouchdb/E42528" height="48" alt="CouchDB"/></a>
+</p>
 
----
+### ⚙️ Data Pipelines & Orchestration
 
-## 📚 Learning Journey
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="48" alt="Airflow"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apachekafka/231F20" height="48" alt="Kafka"/></a>
+</p>
 
-| Area | Topics |
-|---|---|
-| **Python Development** | Python, Functions, Data Structures, Pandas, NumPy |
-| **Database Engineering** | SQL, RDBMS, Database Design, Database Administration |
-| **ETL Engineering** | Extraction, Transformation, Loading, Data Pipelines |
-| **Workflow Automation** | Bash, Apache Airflow, Apache Kafka |
-| **Data Warehousing** | Star Schema, Dimensional Modelling, Warehouse Architecture |
-| **NoSQL & Big Data** | MongoDB, Cassandra, Hadoop, Apache Spark |
-| **Analytics** | Data Analysis, BI Dashboards, Looker |
-| **Cloud & AI** | Snowflake, Cloud Data Concepts, Generative AI |
+### ⚡ Big Data & Processing
 
----
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="48" alt="Apache Spark"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apachespark/E25A1C" height="48" alt="PySpark"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/apachehadoop/66CCFF" height="48" alt="Hadoop"/></a>
+</p>
 
-## 🏅 Certifications & Learning
+### 🏛️ Data Architecture
 
-- **Snowflake Hands-On Essentials: Data Warehousing**
-- **Snowflake Hands-On Essentials: Collaboration & Marketplace**
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://img.shields.io/badge/ETL-Data%20Pipelines-00A884?style=for-the-badge" alt="ETL"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://img.shields.io/badge/Star%20Schema-Data%20Modeling-2563EB?style=for-the-badge" alt="Star Schema"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://img.shields.io/badge/Data%20Quality-Validation-0D9488?style=for-the-badge" alt="Data Quality"/></a>
+</p>
 
----
+### 📈 BI & Analytics
 
-## 📊 GitHub Statistics
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/googlelooker/4285F4" height="48" alt="Looker"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://cdn.simpleicons.org/ibm/1261FE" height="48" alt="Cognos"/></a>
+</p>
 
-<div align="center">
+### ☁️ Cloud Data Platforms
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=alizafarsec1&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/alizafarsec1)
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=snowflake" height="48" alt="Snowflake"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=azure" height="48" alt="Azure"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS"/></a>
+</p>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alizafarsec1&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/alizafarsec1)
+### 🧰 Development Tools
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=alizafarsec1&theme=tokyonight&hide_border=true)](https://github.com/alizafarsec1)
-
-![Profile Views](https://komarev.com/ghpvc/?username=alizafarsec1&style=flat&color=00A884&label=Profile+Views)
-
-</div>
-
----
-
-## 🎯 Current Goals
-
-- Strengthen Python and SQL skills.
-- Build production-style ETL pipelines.
-- Improve database design and optimization.
-- Learn Apache Airflow, Kafka, and Spark.
-- Explore Snowflake and cloud data platforms.
-- Develop end-to-end data engineering projects.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in data engineering, cloud technologies, practical projects, and learning opportunities.
-
-| Channel | Link |
-|---|---|
-| 🌐 Portfolio | [ali-dataengineer.vercel.app](https://ali-dataengineer.vercel.app/) |
-| 💻 GitHub | [github.com/alizafarsec1](https://github.com/alizafarsec1) |
-
-<div align="center">
-
-⭐ **Thanks for visiting my GitHub profile!** ⭐
-
-*Learning, building, and growing — one data pipeline at a time.*
-
-</div>
+<p align="left">
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code"/></a>
+<a href="https://github.com/alizafarsec1"><img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"/></a>
+</p>
