@@ -7,7 +7,7 @@
   <a href="https://ali-dataengineer.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/ali-zafar-sec1/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alizafarsec1">
@@ -35,17 +35,7 @@ I'm passionate about transforming raw data into meaningful information and learn
 - 💡 Learning through hands-on projects and practical challenges.
 - 🚀 Working towards becoming a professional Cloud Data Engineer.
 
-## 🧭 Quick Navigation
-
-<p align="center">
-  <a href="#-about-me">About</a> •
-  <a href="#-technical-skills">Skills</a> •
-  <a href="#-featured-project">Projects</a> •
-  <a href="#-learning-journey">Learning</a> •
-  <a href="#-certifications">Certifications</a> •
-  <a href="#-github-statistics">Statistics</a> •
-  <a href="#-connect-with-me">Contact</a>
-</p>
+ 
 
 ---
 
@@ -186,7 +176,7 @@ I'm continuously improving my technical knowledge through structured learning an
   <a href="https://ali-dataengineer.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/ali-zafar-sec1/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alizafarsec1">
