@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://ali-dataengineer.vercel.app/" target="_blank">
-    <img src="https://shields.io" alt="Portfolio" />
+    <img src="[https://shields.io](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" alt="LinkedIn" />
