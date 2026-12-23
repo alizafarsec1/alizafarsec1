@@ -1,5 +1,5 @@
 
-<h1 align="center">Ali Zafar</h1>
+<h1 align="center">Hi, I'm Ali Zafar 👋</h1>
 
 <h3 align="center">Aspiring Cloud Data Engineer | Python | SQL | Data Engineering</h3>
 
@@ -7,7 +7,7 @@
   <a href="https://ali-dataengineer.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/ali-zafar-sec1/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alizafarsec1">
@@ -186,7 +186,7 @@ I'm continuously improving my technical knowledge through structured learning an
   <a href="https://ali-dataengineer.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/ali-zafar-sec1/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/alizafarsec1">
